@@ -538,6 +538,26 @@ function openGift(){
 }
 
 </script>
+<audio id="bgMusic" loop>
+    <source src="maa.mp3" type="audio/mp3">
+</audio>
 
+<script>
+
+function openGift(){
+
+    document.getElementById("giftSection").style.display = "none";
+
+    document.getElementById("mainContent").classList.remove("hidden");
+
+    // PLAY MUSIC
+
+    const music = document.getElementById("bgMusic");
+
+    music.play();
+
+}
+
+</script>
 </body>
 </html>
